@@ -1,0 +1,126 @@
+
+.bg-con{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    justify-content: center;
+    font-family: "Roboto";
+    background-size: cover;
+    list-style-type: none;
+    background-color: aquamarine;
+}
+
+.img{
+    width: 200px;
+    height: 200px;
+    border-radius: 90px;
+}
+
+.data-con{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    background-color: rgb(202, 255, 127);
+    padding: 70px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 330px;
+    align-items: center;
+    background-size: cover;
+}
+
+.anchor-link{
+    color: green;
+    font-family:sans-serif ;
+    padding-top: 20px;
+}
+
+.time-list{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    list-style-type: none;
+    background-color: azure;
+    padding: 10px;
+    padding-left: 50px;
+    text-align: center;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    
+}
+
+.timings-heading{
+    font-family: sans-serif;
+    color: rgb(165, 177, 192);
+}
+
+.name-heading{
+    font-family: Gill Sans;
+    color: rgb(255, 140, 0);
+    font-weight: bold;
+    text-align: center;
+}
+
+.specialization{
+    font-family: "Roboto";
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(232, 20, 236);
+}
+
+.available{
+    font-weight: bold;
+    font-family: 'Open Sans';
+}
+
+.btn{
+    font-family: "Roboto";
+    font-weight: bold;
+    background-color: rgb(136, 91, 154);
+    border-radius: 8px;
+    border: 0px;
+    width: 100px;
+    padding: 5px;
+    color: rgb(40, 201, 19);
+}
+
+
+
+
+.form-container {
+  margin: 20px;
+  padding: 30px;
+  border: 1px solid #b94a4a;
+  border-radius: 8px;
+}
+
+.form-container input {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #888;
+}
+
+.btn-submit {
+  background-color: #2e77d0;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.confirmation-msg {
+  background-color: #e6ffed;
+  color: #2e7d32;
+  padding: 10px;
+  margin: 20px;
+  border-left: 4px solid #2e7d32;
+  font-weight: 500;
+}
